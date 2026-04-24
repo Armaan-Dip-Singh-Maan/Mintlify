@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mintlify-Style Documentation Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="top-nav">
+      <div class="container nav-inner">
+        <a class="brand" href="#">
+          <img src="assets/logo-mintlify.svg" alt="Mintlify logo">
+        </a>
+        <nav class="nav-links">
+          <a href="#">Platform</a>
+          <a href="#">Docs</a>
+          <a href="#">Customers</a>
+          <a href="#">Pricing</a>
+        </nav>
+        <a class="btn btn-primary" href="#">Start now</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">The Intelligent Knowledge Platform</p>
+            <h1>World-class documentation built for humans and AI</h1>
+            <p class="lead">Create, maintain, and scale product docs with a structure that is fast to read and easy to trust.</p>
+            <form class="hero-form">
+              <label class="visually-hidden" for="email">Email address</label>
+              <input id="email" type="email" placeholder="Enter your work email">
+              <button class="btn btn-primary" type="button">Get started</button>
+            </form>
+          </div>
+          <div class="hero-visual card">
+            <img src="assets/hero-illustration.svg" alt="Documentation interface illustration">
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-preview section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Documentation Preview</h2>
+            <p>Familiar docs layout with clear information hierarchy and practical navigation.</p>
+          </div>
+          <div class="docs-layout card">
+            <aside class="docs-sidebar">
+              <h3>Getting Started</h3>
+              <ul>
+                <li>Introduction</li>
+                <li>Quickstart</li>
+                <li>Authentication</li>
+                <li>SDK Setup</li>
+              </ul>
+              <h3>API Reference</h3>
+              <ul>
+                <li>Endpoints</li>
+                <li>Rate Limits</li>
+                <li>Errors</li>
+                <li>Webhooks</li>
+              </ul>
+            </aside>
+            <div class="docs-cards">
+              <article class="content-card">
+                <h4>Quickstart Guide</h4>
+                <p>Set up your first integration in under 10 minutes with clear examples.</p>
+              </article>
+              <article class="content-card">
+                <h4>API Authentication</h4>
+                <p>Learn secure token handling with implementation notes and common mistakes.</p>
+              </article>
+              <article class="content-card">
+                <h4>Webhooks</h4>
+                <p>Receive real-time events and process payloads with robust retry behavior.</p>
+              </article>
+              <article class="content-card">
+                <h4>Error Handling</h4>
+                <p>Understand status codes, retries, and best practices for resilient clients.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trusted-by section">
+        <div class="container">
+          <p class="trusted-label">Loved by teams at</p>
+          <div class="logo-row card">
+            <img src="assets/logo-company.svg" alt="Anthropic">
+            <img src="assets/logo-company.svg" alt="Vercel">
+            <img src="assets/logo-company.svg" alt="Replit">
+            <img src="assets/logo-company.svg" alt="Laravel">
+            <img src="assets/logo-company.svg" alt="Fidelity">
+            <img src="assets/logo-company.svg" alt="Loops">
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-highlights section">
+        <div class="container">
+          <div class="feature-grid">
+            <div class="feature-copy">
+              <p class="eyebrow">Built for both people and AI</p>
+              <h2>Publish knowledge where users and agents can find it</h2>
+              <p>Use clean, semantic content architecture inspired by modern docs sites to increase discoverability.</p>
+            </div>
+            <div class="feature-visual card">
+              <img src="assets/feature-mock.svg" alt="LLM and developer workflow illustration">
+            </div>
+          </div>
+
+          <div class="feature-grid reverse">
+            <div class="feature-copy">
+              <p class="eyebrow">Self-updating knowledge management</p>
+              <h2>Keep documentation accurate as your product evolves</h2>
+              <p>Use consistent layouts and reusable components so updates remain fast and predictable.</p>
+            </div>
+            <div class="feature-visual card">
+              <img src="assets/feature-mock.svg" alt="Content maintenance workflow illustration">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="assistant-preview section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Intelligent Assistant Preview</h2>
+            <p>Turn every visit into a guided, contextual documentation experience.</p>
+          </div>
+          <div class="assistant-shell card">
+            <img src="assets/ui-assistant.svg" alt="Assistant user interface preview">
+          </div>
+        </div>
+      </section>
+
+      <section class="enterprise section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Bring intelligence to enterprise knowledge</h2>
+            <p>Security, compliance, and governance patterns that support large organizations.</p>
+          </div>
+          <div class="enterprise-grid">
+            <article class="feature-card card">
+              <img src="assets/icon-feature.svg" alt="Security icon">
+              <h3>Security</h3>
+              <p>Enterprise-grade controls with secure access and protected content delivery.</p>
+            </article>
+            <article class="feature-card card">
+              <img src="assets/icon-feature.svg" alt="Compliance icon">
+              <h3>Compliance</h3>
+              <p>Support for SOC 2-aligned practices and roadmap readiness for additional standards.</p>
+            </article>
+            <article class="feature-card card">
+              <img src="assets/icon-feature.svg" alt="Access control icon">
+              <h3>Access Control</h3>
+              <p>Role-based permissions and SSO-friendly architecture for teams at scale.</p>
+            </article>
+            <article class="feature-card card">
+              <img src="assets/icon-feature.svg" alt="Support icon">
+              <h3>Partnership Support</h3>
+              <p>White-glove onboarding and migration support for critical documentation workflows.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-studies section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Customer Stories</h2>
+            <p>How documentation leaders use this structure to move faster with fewer support bottlenecks.</p>
+          </div>
+          <div class="stories-grid">
+            <article class="story-card card">
+              <img src="assets/story-card.svg" alt="Anthropic case study preview">
+              <h3>Anthropic</h3>
+              <p>Scaled product docs for multiple fast-moving AI products.</p>
+              <a href="#">Read story</a>
+            </article>
+            <article class="story-card card">
+              <img src="assets/story-card.svg" alt="Perplexity case study preview">
+              <h3>Perplexity</h3>
+              <p>Improved discoverability and onboarding through clearer structure.</p>
+              <a href="#">Read story</a>
+            </article>
+            <article class="story-card card">
+              <img src="assets/story-card.svg" alt="Vercel case study preview">
+              <h3>Vercel</h3>
+              <p>Expanded API reference content while preserving consistency.</p>
+              <a href="#">Read story</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta section">
+        <div class="container cta-card card">
+          <h2>Make documentation your winning advantage</h2>
+          <p>Build structured, trusted docs that support both users and AI-native workflows.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#">Get started for free</a>
+            <a class="btn btn-secondary" href="#">Get a demo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/logo-mintlify.svg" alt="Mintlify logo">
+          <p>Modern docs structure inspired by Mintlify.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <a href="#">Platform</a>
+          <a href="#">Pricing</a>
+          <a href="#">Customers</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#">Documentation</a>
+          <a href="#">Guides</a>
+          <a href="#">Blog</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Mintlify-Style Assignment. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg width="240" height="58" viewBox="0 0 240 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="56" height="56" rx="14" fill="#18E299"/>
+  <path d="M18 38V20H24L29 31L34 20H40V38H35V28L31 36H27L23 28V38H18Z" fill="#073222"/>
+  <text x="72" y="37" fill="#10211C" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">mintlify</text>
+</svg>
